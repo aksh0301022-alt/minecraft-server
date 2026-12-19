@@ -1,0 +1,10 @@
+{
+  // How often each player gets checked for items that belong to someone else, in ticks
+  "sweep_interval": 20,
+  // Also check the ender chest
+  "sweep_ender_chest": true,
+  // Creative players can pick up, drop and keep items bound to someone else
+  "creative_bypass": true,
+  // Tell players in chat when an item binds to them on its own
+  "bind_message": true
+}

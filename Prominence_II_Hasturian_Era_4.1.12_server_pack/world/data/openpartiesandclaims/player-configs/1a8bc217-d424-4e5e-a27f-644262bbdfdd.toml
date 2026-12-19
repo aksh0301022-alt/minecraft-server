@@ -1,0 +1,136 @@
+[playerConfig]
+	bonusPlayerGroups = 0
+	customPlayerGroups = []
+	bonusPlayerGroupSpace = 0
+	lastPermissionValues = []
+	version = 18
+
+	[playerConfig.claims]
+		bonusChunkForceloads = 0
+		allowedToAddForceloads = true
+		color = 0
+		wholePartyCanClaim = false
+		allowedToClaim = true
+		usedServerSub = "main"
+		usedPartySub = "main"
+		bonusAnchors = 0
+		protectClaimedChunks = true
+		usedSub = "main"
+		name = ""
+		bonusChunkClaims = 0
+		bonusAnchorRange = 0
+
+		[playerConfig.claims.protection]
+			playerDeathLoot = "N"
+			neighborChunksItemUse = true
+			pistonBarrier = true
+			overrideMobGriefingRule = true
+			fluidBarrier = true
+			dispenserBarrier = true
+
+			[playerConfig.claims.protection.exceptions]
+				netherPortalsPlayers = "N"
+				projectileHitHostileSpawn = "N"
+				spawnersHostile = true
+				targetsByProjectiles = "N"
+				netherPortalsMobs = "N"
+				itemPickupPlayers = "E"
+				entitiesRedirect = true
+				itemPickupMobs = "E"
+				itemTossRedirect = true
+				entitiesByOther = "N"
+				playerLightning = "N"
+				reclaimable = "N"
+				platesByOther = "N"
+				tripwireByOther = "N"
+				entitiesByMobs = "N"
+				netherPortalsOther = "N"
+				naturalSpawnHostile = true
+				blocksRedirect = true
+				projectileHitFriendlySpawn = "N"
+				mobLoot = "E"
+				frostWalking = "N"
+				entitiesByExplosions = false
+				tripwireByMobs = "N"
+				fireSpread = false
+				tripwireByPlayers = "N"
+				cropTrample = false
+				blocksByOther = "N"
+				playersByOther = true
+				chorusFruitTeleport = "N"
+				blocksByMobs = "N"
+				xpPickup = "E"
+				itemUse = "N"
+				spawnersFriendly = true
+				blocksByExplosions = false
+				platesByMobs = "N"
+				raids = false
+				itemPickupRedirect = false
+				playersRedirect = true
+				itemTossPlayers = "E"
+				fullAccess = "P"
+				itemTossMobs = "E"
+				buttonsByProjectiles = "N"
+				playersByPlayers = true
+				entitiesByFire = false
+				itemTossOther = "E"
+				entitiesByPlayers = "N"
+				naturalSpawnFriendly = true
+				blocksByPlayers = "N"
+				platesByPlayers = "N"
+				canClaimNextTo = "N"
+				playersByMobs = true
+
+				[playerConfig.claims.protection.exceptions.groups]
+					[playerConfig.claims.protection.exceptions.groups.item]
+						[playerConfig.claims.protection.exceptions.groups.item.interact]
+							Books = "N"
+					[playerConfig.claims.protection.exceptions.groups.block]
+						[playerConfig.claims.protection.exceptions.groups.block.break]
+							Crops = "N"
+						[playerConfig.claims.protection.exceptions.groups.block.interact]
+							Ender_Chests = "N"
+							Enchanting_Tables = "N"
+							Beds = "N"
+							Chests = "N"
+							Barrels = "N"
+							Furnaces = "N"
+							Beacons = "N"
+							Hoppers = "N"
+							Doors = "N"
+							Shulker_Boxes = "N"
+							Anvils = "N"
+							Controls = "N"
+							Dispenser-like = "N"
+							WaystoneControl = "N"
+					[playerConfig.claims.protection.exceptions.groups.entity]
+						[playerConfig.claims.protection.exceptions.groups.entity.droppedItemAccess]
+							Villagers = "N"
+							Foxes = "N"
+							Piglins = "N"
+						[playerConfig.claims.protection.exceptions.groups.entity.blockAccess]
+							Villagers = "N"
+						[playerConfig.claims.protection.exceptions.groups.entity.barrier]
+							Ender_Pearls = "E"
+							Players = "E"
+						[playerConfig.claims.protection.exceptions.groups.entity.handInteract]
+							Item_Frames = "N"
+						[playerConfig.claims.protection.exceptions.groups.entity.break]
+							Livestock = "N"
+						[playerConfig.claims.protection.exceptions.groups.entity.interact]
+							Armor_Stands = "N"
+							Traders = "N"
+							Players = "N"
+						[playerConfig.claims.protection.exceptions.groups.entity.playerAccess]
+							Zombies = "N"
+						[playerConfig.claims.protection.exceptions.groups.entity.entityAccess]
+							Zombies = "N"
+		[playerConfig.claims.forceload]
+			offlineForceload = false
+			enabled = true
+	[playerConfig.parties]
+		shareLocationWithParty = true
+		shareLocationWithMutualAllyParties = false
+		name = ""
+		receiveLocationsFromMutualAllyParties = false
+		receiveLocationsFromParty = true

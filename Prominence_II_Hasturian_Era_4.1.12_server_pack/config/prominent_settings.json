@@ -1,0 +1,6 @@
+{
+  "useClassicOptionsScreen": true,
+  "scrollSpeed": 1.0,
+  "menuTransitions": true,
+  "dimensionTransitions": "first_time"
+}

@@ -1,0 +1,40 @@
+{
+  "avg_player_dps": 1200,
+  "boss_damage_mitigation": 0.3,
+  "kill_fraction_level_1": 0.1,
+  "kill_fraction_at_anchor": 1.1,
+  "anchor_level": 35,
+  "wall_per_level": 1.35,
+  "damage_growth_per_level": 1.03,
+  "damage_base_mult": 1,
+  "full_party_min_level": 25,
+  "reward_cap_level": 25,
+  "party_dps_units": [
+    1,
+    2,
+    2.6,
+    3.2,
+    3.6
+  ],
+  "party_boss_damage_mult": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1
+  ],
+  essence_drops: [
+    { 
+      item: "prominent:lesser_unholy_essence",
+      min_level: 1,
+      chance: 0.5,
+      count: 1
+    },
+    {
+      item: "prominent:greater_unholy_essence",
+      min_level: 13,
+      chance: 0.6,
+      count: 1
+    }
+  ]
+}

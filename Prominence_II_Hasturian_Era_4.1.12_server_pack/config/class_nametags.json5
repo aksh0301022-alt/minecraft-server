@@ -1,0 +1,16 @@
+{
+  // Turns the class nametag line on or off
+  "enabled": true,
+  // Fallback texture icon when no spellbook is equipped
+  "no_spellbook_texture": "class_nametags:textures/icon/no_class.png",
+  // Color for local player nametag (#RRGGBB or #AARRGGBB)
+  "color_self": "#6590D6",
+  // Color for party members and allies (#RRGGBB or #AARRGGBB)
+  "color_ally": "#6BBF7F",
+  // Color for recent pvp enemies (#RRGGBB or #AARRGGBB)
+  "color_enemy": "#D14141",
+  // Color for other players (#RRGGBB or #AARRGGBB)
+  "color_other": "#FBD93C",
+  // Custom texture overrides for specific spellbooks (e.g. 'wizards:fire_spell_book': 'modid:textures/icon.png'). Empty or missing keys use the item sprite.
+  "icon_textures": {}
+}

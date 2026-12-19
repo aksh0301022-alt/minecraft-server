@@ -1,0 +1,4 @@
+{
+  // Show the level plate left of player names. Needs the class line from Class Nametags to be enabled.
+  "show_level_plate": true
+}

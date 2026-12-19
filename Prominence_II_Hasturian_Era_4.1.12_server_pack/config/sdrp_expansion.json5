@@ -1,0 +1,14 @@
+{
+  // Turn this off to leave Simple Discord Rich Presence alone
+  "enabled": true,
+  // How often the presence is refreshed while in a world, in ticks
+  "update_interval_ticks": 200,
+  // First line. Placeholders: {biome} {dimension} {dimension_path} {player} {health} {max_health} {x} {y} {z}
+  "details": "📍 {biome}, {dimension}",
+  // Second line. Leave empty to keep what SDRP shows
+  "state": "",
+  // Small image key. Leave empty to keep what SDRP shows
+  "small_image": "",
+  // Small image hover text. Leave empty to keep what SDRP shows
+  "small_image_text": ""
+}

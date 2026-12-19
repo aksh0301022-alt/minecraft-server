@@ -1,0 +1,7 @@
+{
+  // Each rule picks dimensions with one of "id", "prefix" or "regex" and says what Iris should treat them as.
+  // "as" can be overworld, nether, end, any dimension id like mymod:somewhere, or none to leave the dimension alone.
+  // Rules here are checked before the ones mods ship, and the first match wins.
+  // Example: { "prefix": "mymod:arena_", "as": "end" }
+  "rules": []
+}

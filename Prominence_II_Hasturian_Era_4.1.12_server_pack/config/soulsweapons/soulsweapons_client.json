@@ -1,0 +1,7 @@
+{
+  "always_show_item_tooltip": false,
+  "always_show_item_lore": false,
+  "disable_target_posture_hud": true,
+  "disable_player_posture_hud": true,
+  "disable_player_bleed_hud": true
+}

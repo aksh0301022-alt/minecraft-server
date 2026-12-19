@@ -1,0 +1,13 @@
+{
+  // Empty hands attack with the fist preset
+  "enabled": true,
+  // Better Combat weapon attributes preset used for empty hands
+  "fist_preset": "bettercombat:fist",
+  // Punches take this many times longer than a normal empty hand swing
+  "unarmed_cooldown_multiplier": 3.0,
+  // Looking at a block with an empty hand mines it instead of punching
+  "block_break_bypass": true,
+  // No offhand swing when the offhand is empty and the main hand holds a weapon
+  // Only applies while enabled is true
+  "prevent_empty_offhand_attack": true
+}

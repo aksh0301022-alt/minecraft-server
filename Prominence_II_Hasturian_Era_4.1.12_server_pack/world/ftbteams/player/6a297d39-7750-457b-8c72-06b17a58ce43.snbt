@@ -1,0 +1,17 @@
+{
+	id: "6a297d39-7750-457b-8c72-06b17a58ce43"
+	type: "player"
+	player_name: "Todderoz"
+	ranks: {
+		6a297d39-7750-457b-8c72-06b17a58ce43: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Todderoz"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59AAFF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

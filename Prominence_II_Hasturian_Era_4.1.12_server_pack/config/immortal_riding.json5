@@ -1,0 +1,6 @@
+{
+  // Let other players hurt a mount that someone is riding. Turn this on for PvP
+  "allow_player_damage": false,
+  // Let the rider hurt their own mount
+  "allow_rider_damage": false
+}

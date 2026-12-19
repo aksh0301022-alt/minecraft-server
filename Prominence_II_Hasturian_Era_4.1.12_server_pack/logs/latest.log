@@ -1,0 +1,74 @@
+[00:21:13] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[00:21:13] [Server thread/INFO]: close<--[HERE]
+[00:21:16] [Server thread/INFO]: Stopping the server
+[00:21:17] [Immersive Optimization Worker/INFO]: Shutting down Immersive Optimization worker
+[00:21:17] [Server thread/INFO]: Invalidated damage temperature effect registry cache
+[00:21:17] [Server thread/INFO]: Resetting environment controller...
+[00:21:17] [Server thread/INFO]: Stopping IO worker...
+[00:21:17] [Server thread/INFO]: Stopped IO worker!
+[00:21:17] [Server thread/INFO]: Stopping server
+[00:21:17] [Server thread/INFO]: Saving players
+[00:21:17] [Server thread/INFO]: Saving worlds
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/prominent:vaaz_past
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/prominent:cinderstone_depths
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:venus_orbit
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/prominent:vaaz_present_build
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:earth_orbit
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecells:insufferable_crypt
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:mars_orbit
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:venus
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/prominent:vaaz_present
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:glacio
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/prominent:vaaz_assault_build
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:mercury_orbit
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecells:ramparts
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:mercury
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:moon
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecells:promenade
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/prominent:vaaz_past_build
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecells:prison
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:mars
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:moon_orbit
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/spellbladenext:glassocean
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/prominent:unholy_prison
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecells:black_bridge
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/prominent:vaaz_volcano
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ad_astra:glacio_orbit
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/aquamirae:the_maelstrom
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/prominent:vaaz_assault
+[00:21:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/ae2:spatial_storage
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (vaaz_past): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (cinderstone_depths): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (venus_orbit): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (vaaz_present_build): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (earth_orbit): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (insufferable_crypt): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (mars_orbit): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (venus): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (vaaz_present): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (glacio): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (vaaz_assault_build): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (mercury_orbit): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (ramparts): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (mercury): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (promenade): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (vaaz_past_build): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (prison): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (mars): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (moon_orbit): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (glassocean): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (unholy_prison): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (black_bridge): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (vaaz_volcano): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (glacio_orbit): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (the_maelstrom): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (vaaz_assault): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved
+[00:21:17] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
